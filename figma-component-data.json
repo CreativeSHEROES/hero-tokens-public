@@ -289,7 +289,7 @@
           "layout": {
             "paddingXVar": "spacing/2",
             "paddingYVar": "spacing/1",
-            "cornerRadiusVar": "border/radius/rounded"
+            "cornerRadiusVar": "border/radius/label"
           },
           "fillVar": "Fl\u00e4che/inverse",
           "borderVar": null,
@@ -317,7 +317,7 @@
           "layout": {
             "paddingXVar": "spacing/2",
             "paddingYVar": "spacing/1",
-            "cornerRadiusVar": "border/radius/rounded"
+            "cornerRadiusVar": "border/radius/label"
           },
           "fillVar": "action/neutral/bg",
           "borderVar": null,
@@ -345,7 +345,7 @@
           "layout": {
             "paddingXVar": "spacing/2",
             "paddingYVar": "spacing/1",
-            "cornerRadiusVar": "border/radius/rounded"
+            "cornerRadiusVar": "border/radius/label"
           },
           "fillVar": "highlight/accentFill/bg",
           "borderVar": null,
@@ -373,7 +373,7 @@
           "layout": {
             "paddingXVar": "spacing/2",
             "paddingYVar": "spacing/1",
-            "cornerRadiusVar": "border/radius/rounded"
+            "cornerRadiusVar": "border/radius/label"
           },
           "fillVar": "highlight/new/bg",
           "borderVar": null,
@@ -401,7 +401,7 @@
           "layout": {
             "paddingXVar": "spacing/2",
             "paddingYVar": "spacing/1",
-            "cornerRadiusVar": "border/radius/rounded"
+            "cornerRadiusVar": "border/radius/label"
           },
           "fillVar": "highlight/ai/bg",
           "borderVar": null,
@@ -429,7 +429,7 @@
           "layout": {
             "paddingXVar": "spacing/2",
             "paddingYVar": "spacing/1",
-            "cornerRadiusVar": "border/radius/rounded"
+            "cornerRadiusVar": "border/radius/label"
           },
           "fillVar": null,
           "borderVar": "Fl\u00e4che/ink",
@@ -457,7 +457,7 @@
           "layout": {
             "paddingXVar": "spacing/2",
             "paddingYVar": "spacing/1",
-            "cornerRadiusVar": "border/radius/rounded"
+            "cornerRadiusVar": "border/radius/label"
           },
           "fillVar": null,
           "borderVar": "border/accent",
@@ -485,7 +485,7 @@
           "layout": {
             "paddingXVar": "spacing/4",
             "paddingYVar": "spacing/2",
-            "cornerRadiusVar": "border/radius/rounded"
+            "cornerRadiusVar": "border/radius/label"
           },
           "fillVar": "Fl\u00e4che/inverse",
           "borderVar": null,
@@ -513,7 +513,7 @@
           "layout": {
             "paddingXVar": "spacing/4",
             "paddingYVar": "spacing/2",
-            "cornerRadiusVar": "border/radius/rounded"
+            "cornerRadiusVar": "border/radius/label"
           },
           "fillVar": "action/neutral/bg",
           "borderVar": null,
@@ -541,7 +541,7 @@
           "layout": {
             "paddingXVar": "spacing/4",
             "paddingYVar": "spacing/2",
-            "cornerRadiusVar": "border/radius/rounded"
+            "cornerRadiusVar": "border/radius/label"
           },
           "fillVar": "highlight/accentFill/bg",
           "borderVar": null,
@@ -569,7 +569,7 @@
           "layout": {
             "paddingXVar": "spacing/4",
             "paddingYVar": "spacing/2",
-            "cornerRadiusVar": "border/radius/rounded"
+            "cornerRadiusVar": "border/radius/label"
           },
           "fillVar": "highlight/new/bg",
           "borderVar": null,
@@ -597,7 +597,7 @@
           "layout": {
             "paddingXVar": "spacing/4",
             "paddingYVar": "spacing/2",
-            "cornerRadiusVar": "border/radius/rounded"
+            "cornerRadiusVar": "border/radius/label"
           },
           "fillVar": "highlight/ai/bg",
           "borderVar": null,
@@ -625,7 +625,7 @@
           "layout": {
             "paddingXVar": "spacing/4",
             "paddingYVar": "spacing/2",
-            "cornerRadiusVar": "border/radius/rounded"
+            "cornerRadiusVar": "border/radius/label"
           },
           "fillVar": null,
           "borderVar": "Fl\u00e4che/ink",
@@ -653,7 +653,7 @@
           "layout": {
             "paddingXVar": "spacing/4",
             "paddingYVar": "spacing/2",
-            "cornerRadiusVar": "border/radius/rounded"
+            "cornerRadiusVar": "border/radius/label"
           },
           "fillVar": null,
           "borderVar": "border/accent",
@@ -681,7 +681,7 @@
           "layout": {
             "paddingXVar": "spacing/6",
             "paddingYVar": "spacing/3",
-            "cornerRadiusVar": "border/radius/rounded"
+            "cornerRadiusVar": "border/radius/label"
           },
           "fillVar": "Fl\u00e4che/inverse",
           "borderVar": null,
@@ -709,7 +709,7 @@
           "layout": {
             "paddingXVar": "spacing/6",
             "paddingYVar": "spacing/3",
-            "cornerRadiusVar": "border/radius/rounded"
+            "cornerRadiusVar": "border/radius/label"
           },
           "fillVar": "action/neutral/bg",
           "borderVar": null,
@@ -737,7 +737,7 @@
           "layout": {
             "paddingXVar": "spacing/6",
             "paddingYVar": "spacing/3",
-            "cornerRadiusVar": "border/radius/rounded"
+            "cornerRadiusVar": "border/radius/label"
           },
           "fillVar": "highlight/accentFill/bg",
           "borderVar": null,
@@ -765,7 +765,7 @@
           "layout": {
             "paddingXVar": "spacing/6",
             "paddingYVar": "spacing/3",
-            "cornerRadiusVar": "border/radius/rounded"
+            "cornerRadiusVar": "border/radius/label"
           },
           "fillVar": "highlight/new/bg",
           "borderVar": null,
@@ -793,7 +793,7 @@
           "layout": {
             "paddingXVar": "spacing/6",
             "paddingYVar": "spacing/3",
-            "cornerRadiusVar": "border/radius/rounded"
+            "cornerRadiusVar": "border/radius/label"
           },
           "fillVar": "highlight/ai/bg",
           "borderVar": null,
@@ -821,7 +821,7 @@
           "layout": {
             "paddingXVar": "spacing/6",
             "paddingYVar": "spacing/3",
-            "cornerRadiusVar": "border/radius/rounded"
+            "cornerRadiusVar": "border/radius/label"
           },
           "fillVar": null,
           "borderVar": "Fl\u00e4che/ink",
@@ -849,7 +849,7 @@
           "layout": {
             "paddingXVar": "spacing/6",
             "paddingYVar": "spacing/3",
-            "cornerRadiusVar": "border/radius/rounded"
+            "cornerRadiusVar": "border/radius/label"
           },
           "fillVar": null,
           "borderVar": "border/accent",
@@ -951,7 +951,7 @@
                           "layout": {
                             "paddingXVar": "spacing/2",
                             "paddingYVar": "spacing/1",
-                            "cornerRadiusVar": "border/radius/rounded"
+                            "cornerRadiusVar": "border/radius/label"
                           },
                           "fillVar": "highlight/new/bg",
                           "borderVar": null,
@@ -1121,7 +1121,7 @@
                 "kind": "iconBadge",
                 "name": "Icon-Container",
                 "size": 48,
-                "radiusVar": "border/radius/rounded",
+                "radiusVar": "border/radius/full",
                 "fillVar": "background/primary",
                 "glyph": "\uf015",
                 "font": {
@@ -1282,7 +1282,7 @@
                           "layout": {
                             "paddingXVar": "spacing/2",
                             "paddingYVar": "spacing/1",
-                            "cornerRadiusVar": "border/radius/rounded"
+                            "cornerRadiusVar": "border/radius/label"
                           },
                           "fillVar": "highlight/new/bg",
                           "borderVar": null,
@@ -1452,7 +1452,7 @@
                 "kind": "iconBadge",
                 "name": "Icon-Container",
                 "size": 48,
-                "radiusVar": "border/radius/rounded",
+                "radiusVar": "border/radius/full",
                 "fillVar": "background/inverse",
                 "glyph": "\uf015",
                 "font": {
@@ -1613,7 +1613,7 @@
                           "layout": {
                             "paddingXVar": "spacing/2",
                             "paddingYVar": "spacing/1",
-                            "cornerRadiusVar": "border/radius/rounded"
+                            "cornerRadiusVar": "border/radius/label"
                           },
                           "fillVar": "highlight/new/bg",
                           "borderVar": null,
@@ -1783,7 +1783,7 @@
                 "kind": "iconBadge",
                 "name": "Icon-Container",
                 "size": 48,
-                "radiusVar": "border/radius/rounded",
+                "radiusVar": "border/radius/full",
                 "fillVar": "background/inverse",
                 "glyph": "\uf015",
                 "font": {
@@ -6105,7 +6105,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -6141,7 +6141,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -6177,7 +6177,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -6213,7 +6213,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -6249,7 +6249,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -6484,7 +6484,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/ground",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -6520,7 +6520,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/ground",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -6556,7 +6556,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/ground",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -6592,7 +6592,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/ground",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -6628,7 +6628,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/ground",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -6705,7 +6705,7 @@
                                   "layout": {
                                     "paddingXVar": "spacing/4",
                                     "paddingYVar": "spacing/2",
-                                    "cornerRadiusVar": "border/radius/rounded"
+                                    "cornerRadiusVar": "border/radius/label"
                                   },
                                   "fillVar": "highlight/accentFill/bg",
                                   "borderVar": null,
@@ -6898,7 +6898,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -6934,7 +6934,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -6970,7 +6970,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -7006,7 +7006,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -7042,7 +7042,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -7391,7 +7391,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -7427,7 +7427,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -7463,7 +7463,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -7499,7 +7499,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -7535,7 +7535,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -7770,7 +7770,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -7806,7 +7806,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -7842,7 +7842,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -7878,7 +7878,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -7914,7 +7914,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -7990,7 +7990,7 @@
                                   "layout": {
                                     "paddingXVar": "spacing/4",
                                     "paddingYVar": "spacing/2",
-                                    "cornerRadiusVar": "border/radius/rounded"
+                                    "cornerRadiusVar": "border/radius/label"
                                   },
                                   "fillVar": "highlight/accentFill/bg",
                                   "borderVar": null,
@@ -8182,7 +8182,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -8218,7 +8218,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -8254,7 +8254,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -8290,7 +8290,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -8326,7 +8326,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -8675,7 +8675,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -8711,7 +8711,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -8747,7 +8747,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -8783,7 +8783,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -8819,7 +8819,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -9054,7 +9054,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/ground",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -9090,7 +9090,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/ground",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -9126,7 +9126,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/ground",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -9162,7 +9162,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/ground",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -9198,7 +9198,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/ground",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -9275,7 +9275,7 @@
                                   "layout": {
                                     "paddingXVar": "spacing/4",
                                     "paddingYVar": "spacing/2",
-                                    "cornerRadiusVar": "border/radius/rounded"
+                                    "cornerRadiusVar": "border/radius/label"
                                   },
                                   "fillVar": "highlight/accentFill/bg",
                                   "borderVar": null,
@@ -9468,7 +9468,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -9504,7 +9504,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -9540,7 +9540,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -9576,7 +9576,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -9612,7 +9612,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -9961,7 +9961,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -9997,7 +9997,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -10033,7 +10033,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -10069,7 +10069,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -10105,7 +10105,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -10340,7 +10340,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -10376,7 +10376,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -10412,7 +10412,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -10448,7 +10448,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -10484,7 +10484,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -10560,7 +10560,7 @@
                                   "layout": {
                                     "paddingXVar": "spacing/4",
                                     "paddingYVar": "spacing/2",
-                                    "cornerRadiusVar": "border/radius/rounded"
+                                    "cornerRadiusVar": "border/radius/label"
                                   },
                                   "fillVar": "highlight/accentFill/bg",
                                   "borderVar": null,
@@ -10752,7 +10752,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -10788,7 +10788,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -10824,7 +10824,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -10860,7 +10860,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -10896,7 +10896,7 @@
                                                 "kind": "iconBadge",
                                                 "name": "Icon-Container",
                                                 "size": 24,
-                                                "radiusVar": "border/radius/rounded",
+                                                "radiusVar": "border/radius/full",
                                                 "fillVar": "Fl\u00e4che/inverse",
                                                 "glyph": "\uf00c",
                                                 "font": {
@@ -13051,7 +13051,7 @@
                                           "layout": {
                                             "paddingXVar": "spacing/2",
                                             "paddingYVar": "spacing/1",
-                                            "cornerRadiusVar": "border/radius/rounded"
+                                            "cornerRadiusVar": "border/radius/label"
                                           },
                                           "fillVar": "highlight/new/bg",
                                           "borderVar": null,
