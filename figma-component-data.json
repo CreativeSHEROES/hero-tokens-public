@@ -13518,6 +13518,7 @@
   "unsupported": [
     "Accordion",
     "Breadcrumb",
+    "Button Group",
     "Checkbox",
     "Device Mockup",
     "Divider",
