@@ -12865,16 +12865,18 @@
                       {
                         "kind": "frame",
                         "name": "Footer oben",
-                        "dir": "HORIZONTAL",
-                        "gapPx": 94,
+                        "dir": "VERTICAL",
+                        "gapVar": "spacing/16",
                         "sizing": "FILL",
                         "paddingBottomVar": "spacing/24",
                         "children": [
                           {
                             "kind": "frame",
                             "name": "Marke",
-                            "dir": "VERTICAL",
-                            "gapVar": "spacing/12",
+                            "dir": "HORIZONTAL",
+                            "gapVar": "spacing/8",
+                            "counterAlign": "CENTER",
+                            "sizing": "FILL",
                             "children": [
                               {
                                 "kind": "svgShape",
@@ -12885,85 +12887,16 @@
                                 "keepFill": true
                               },
                               {
-                                "kind": "frame",
-                                "name": "Social",
-                                "dir": "HORIZONTAL",
-                                "justify": "SPACE_BETWEEN",
-                                "fixedWidth": 192,
-                                "children": [
-                                  {
-                                    "kind": "glyphs",
-                                    "name": "facebook",
-                                    "glyphs": "\uf09a",
-                                    "font": {
-                                      "family": "Font Awesome 7 Brands",
-                                      "style": "Regular"
-                                    },
-                                    "size": 32,
-                                    "letterSpacing": 0,
-                                    "colorVar": "Fl\u00e4che/ink"
-                                  },
-                                  {
-                                    "kind": "glyphs",
-                                    "name": "instagram",
-                                    "glyphs": "\uf16d",
-                                    "font": {
-                                      "family": "Font Awesome 7 Brands",
-                                      "style": "Regular"
-                                    },
-                                    "size": 32,
-                                    "letterSpacing": 0,
-                                    "colorVar": "Fl\u00e4che/ink"
-                                  },
-                                  {
-                                    "kind": "glyphs",
-                                    "name": "youtube",
-                                    "glyphs": "\uf167",
-                                    "font": {
-                                      "family": "Font Awesome 7 Brands",
-                                      "style": "Regular"
-                                    },
-                                    "size": 32,
-                                    "letterSpacing": 0,
-                                    "colorVar": "Fl\u00e4che/ink"
-                                  },
-                                  {
-                                    "kind": "glyphs",
-                                    "name": "linkedin",
-                                    "glyphs": "\uf08c",
-                                    "font": {
-                                      "family": "Font Awesome 7 Brands",
-                                      "style": "Regular"
-                                    },
-                                    "size": 32,
-                                    "letterSpacing": 0,
-                                    "colorVar": "Fl\u00e4che/ink"
-                                  }
-                                ]
-                              },
-                              {
-                                "kind": "frame",
-                                "name": "Platzhalter",
-                                "dir": "HORIZONTAL",
-                                "counterAlign": "CENTER",
-                                "paddingXVar": "spacing/4",
-                                "paddingYVar": "spacing/2",
-                                "radiusVar": "border/radius/card",
-                                "fillVar": "color/gray/200",
-                                "children": [
-                                  {
-                                    "kind": "text",
-                                    "name": "Label",
-                                    "content": "Companisto-Badge (Platzhalter)",
-                                    "textStyleName": "HERO Type Scale/Body/Body S",
-                                    "styleFontStyleName": "Regular",
-                                    "fontStyleName": null,
-                                    "fontFamily": "Hero",
-                                    "colorVar": "color/gray/900",
-                                    "fontSizeVar": "font/size/s",
-                                    "sizing": "HUG"
-                                  }
-                                ]
+                                "kind": "text",
+                                "name": "Claim",
+                                "content": "DAS BETRIEBSSYSTEM F\u00dcRS HANDWERK.",
+                                "textStyleName": "HERO Type Scale/Headline/Headline S",
+                                "styleFontStyleName": "Bold",
+                                "fontStyleName": null,
+                                "fontFamily": "Hero",
+                                "colorVar": "Fl\u00e4che/inkSecondary",
+                                "fontSizeVar": "font/size/xl",
+                                "sizing": "HUG"
                               }
                             ]
                           },
@@ -13016,60 +12949,6 @@
                                     "colorVar": "Fl\u00e4che/inkSecondary",
                                     "fontSizeVar": "font/size/m",
                                     "sizing": "FILL"
-                                  },
-                                  {
-                                    "kind": "frame",
-                                    "name": "Link",
-                                    "dir": "HORIZONTAL",
-                                    "gapVar": "spacing/2",
-                                    "counterAlign": "CENTER",
-                                    "sizing": "FILL",
-                                    "children": [
-                                      {
-                                        "kind": "text",
-                                        "name": "Link-Label",
-                                        "content": "Updates",
-                                        "textStyleName": "HERO Type Scale/Body/Body M",
-                                        "styleFontStyleName": "Regular",
-                                        "fontStyleName": null,
-                                        "fontFamily": "Hero",
-                                        "colorVar": "Fl\u00e4che/inkSecondary",
-                                        "fontSizeVar": "font/size/m",
-                                        "sizing": "HUG"
-                                      },
-                                      {
-                                        "kind": "pill",
-                                        "name": "Pill (Neu)",
-                                        "def": {
-                                          "name": "Variant=Filled, Color=New, Size=Small",
-                                          "props": {
-                                            "Variant": "Filled",
-                                            "Color": "New",
-                                            "Size": "Small"
-                                          },
-                                          "label": "NEU",
-                                          "layout": {
-                                            "paddingXVar": "spacing/2",
-                                            "paddingYVar": "spacing/1",
-                                            "cornerRadiusVar": "border/radius/label"
-                                          },
-                                          "fillVar": "highlight/new/bg",
-                                          "borderVar": null,
-                                          "text": {
-                                            "content": "NEU",
-                                            "colorVar": "highlight/new/text",
-                                            "fontSizeVar": "font/size/xs",
-                                            "fontFamily": "Hero",
-                                            "fontWeight": 400,
-                                            "fontStyleName": "Regular",
-                                            "textStyleName": "HERO Type Scale/Overline/Overline XS",
-                                            "textCase": "UPPER",
-                                            "letterSpacingPercent": 10,
-                                            "lineHeightPercent": 120
-                                          }
-                                        }
-                                      }
-                                    ]
                                   },
                                   {
                                     "kind": "text",
@@ -13212,7 +13091,7 @@
                                   {
                                     "kind": "text",
                                     "name": "\u00dcberschrift",
-                                    "content": "Kooperationen",
+                                    "content": "HERO empfehlen",
                                     "textStyleName": "HERO Type Scale/Overline/Overline S",
                                     "styleFontStyleName": "Regular",
                                     "fontStyleName": null,
@@ -13236,31 +13115,31 @@
                                   {
                                     "kind": "text",
                                     "name": "Link",
+                                    "content": "Kunden werben Kunden",
+                                    "textStyleName": "HERO Type Scale/Body/Body M",
+                                    "styleFontStyleName": "Regular",
+                                    "fontStyleName": null,
+                                    "fontFamily": "Hero",
+                                    "colorVar": "Fl\u00e4che/inkSecondary",
+                                    "fontSizeVar": "font/size/m",
+                                    "sizing": "FILL"
+                                  },
+                                  {
+                                    "kind": "text",
+                                    "name": "Link",
+                                    "content": "Content Creator",
+                                    "textStyleName": "HERO Type Scale/Body/Body M",
+                                    "styleFontStyleName": "Regular",
+                                    "fontStyleName": null,
+                                    "fontFamily": "Hero",
+                                    "colorVar": "Fl\u00e4che/inkSecondary",
+                                    "fontSizeVar": "font/size/m",
+                                    "sizing": "FILL"
+                                  },
+                                  {
+                                    "kind": "text",
+                                    "name": "Link",
                                     "content": "Partnerschaften",
-                                    "textStyleName": "HERO Type Scale/Body/Body M",
-                                    "styleFontStyleName": "Regular",
-                                    "fontStyleName": null,
-                                    "fontFamily": "Hero",
-                                    "colorVar": "Fl\u00e4che/inkSecondary",
-                                    "fontSizeVar": "font/size/m",
-                                    "sizing": "FILL"
-                                  },
-                                  {
-                                    "kind": "text",
-                                    "name": "Link",
-                                    "content": "Helden werben Helden",
-                                    "textStyleName": "HERO Type Scale/Body/Body M",
-                                    "styleFontStyleName": "Regular",
-                                    "fontStyleName": null,
-                                    "fontFamily": "Hero",
-                                    "colorVar": "Fl\u00e4che/inkSecondary",
-                                    "fontSizeVar": "font/size/m",
-                                    "sizing": "FILL"
-                                  },
-                                  {
-                                    "kind": "text",
-                                    "name": "Link",
-                                    "content": "Unsere Partner",
                                     "textStyleName": "HERO Type Scale/Body/Body M",
                                     "styleFontStyleName": "Regular",
                                     "fontStyleName": null,
@@ -13318,6 +13197,18 @@
                                     "kind": "text",
                                     "name": "Link",
                                     "content": "Presse",
+                                    "textStyleName": "HERO Type Scale/Body/Body M",
+                                    "styleFontStyleName": "Regular",
+                                    "fontStyleName": null,
+                                    "fontFamily": "Hero",
+                                    "colorVar": "Fl\u00e4che/inkSecondary",
+                                    "fontSizeVar": "font/size/m",
+                                    "sizing": "FILL"
+                                  },
+                                  {
+                                    "kind": "text",
+                                    "name": "Link",
+                                    "content": "Auszeichnungen",
                                     "textStyleName": "HERO Type Scale/Body/Body M",
                                     "styleFontStyleName": "Regular",
                                     "fontStyleName": null,
@@ -13446,6 +13337,100 @@
                                 ]
                               }
                             ]
+                          },
+                          {
+                            "kind": "frame",
+                            "name": "Social",
+                            "dir": "HORIZONTAL",
+                            "gapVar": "spacing/6",
+                            "counterAlign": "CENTER",
+                            "sizing": "FILL",
+                            "children": [
+                              {
+                                "kind": "text",
+                                "name": "Social-Link",
+                                "content": "Facebook",
+                                "textStyleName": "HERO Type Scale/Body/Body S",
+                                "styleFontStyleName": "Regular",
+                                "fontStyleName": null,
+                                "fontFamily": "Hero",
+                                "colorVar": "Fl\u00e4che/inkSecondary",
+                                "fontSizeVar": "font/size/s",
+                                "sizing": "HUG"
+                              },
+                              {
+                                "kind": "text",
+                                "name": "Social-Link",
+                                "content": "Instagram",
+                                "textStyleName": "HERO Type Scale/Body/Body S",
+                                "styleFontStyleName": "Regular",
+                                "fontStyleName": null,
+                                "fontFamily": "Hero",
+                                "colorVar": "Fl\u00e4che/inkSecondary",
+                                "fontSizeVar": "font/size/s",
+                                "sizing": "HUG"
+                              },
+                              {
+                                "kind": "text",
+                                "name": "Social-Link",
+                                "content": "YouTube",
+                                "textStyleName": "HERO Type Scale/Body/Body S",
+                                "styleFontStyleName": "Regular",
+                                "fontStyleName": null,
+                                "fontFamily": "Hero",
+                                "colorVar": "Fl\u00e4che/inkSecondary",
+                                "fontSizeVar": "font/size/s",
+                                "sizing": "HUG"
+                              },
+                              {
+                                "kind": "text",
+                                "name": "Social-Link",
+                                "content": "LinkedIn",
+                                "textStyleName": "HERO Type Scale/Body/Body S",
+                                "styleFontStyleName": "Regular",
+                                "fontStyleName": null,
+                                "fontFamily": "Hero",
+                                "colorVar": "Fl\u00e4che/inkSecondary",
+                                "fontSizeVar": "font/size/s",
+                                "sizing": "HUG"
+                              },
+                              {
+                                "kind": "text",
+                                "name": "Social-Link",
+                                "content": "Companisto",
+                                "textStyleName": "HERO Type Scale/Body/Body S",
+                                "styleFontStyleName": "Regular",
+                                "fontStyleName": null,
+                                "fontFamily": "Hero",
+                                "colorVar": "Fl\u00e4che/inkSecondary",
+                                "fontSizeVar": "font/size/s",
+                                "sizing": "HUG"
+                              },
+                              {
+                                "kind": "frame",
+                                "name": "Platzhalter",
+                                "dir": "HORIZONTAL",
+                                "counterAlign": "CENTER",
+                                "paddingXVar": "spacing/4",
+                                "paddingYVar": "spacing/2",
+                                "radiusVar": "border/radius/card",
+                                "fillVar": "color/gray/200",
+                                "children": [
+                                  {
+                                    "kind": "text",
+                                    "name": "Label",
+                                    "content": "ProvenExpert-Rating (Platzhalter)",
+                                    "textStyleName": "HERO Type Scale/Body/Body S",
+                                    "styleFontStyleName": "Regular",
+                                    "fontStyleName": null,
+                                    "fontFamily": "Hero",
+                                    "colorVar": "color/gray/900",
+                                    "fontSizeVar": "font/size/s",
+                                    "sizing": "HUG"
+                                  }
+                                ]
+                              }
+                            ]
                           }
                         ]
                       },
@@ -13459,7 +13444,6 @@
                         "kind": "frame",
                         "name": "Footer unten",
                         "dir": "HORIZONTAL",
-                        "justify": "SPACE_BETWEEN",
                         "counterAlign": "CENTER",
                         "sizing": "FILL",
                         "paddingTopVar": "spacing/12",
@@ -13467,7 +13451,7 @@
                           {
                             "kind": "text",
                             "name": "Copyright",
-                            "content": "\u00a9 HERO Software 2026",
+                            "content": "\u00a9 HERO Software 2026 \u00b7 Das Betriebssystem f\u00fcrs Handwerk.",
                             "textStyleName": "HERO Type Scale/Body/Body S",
                             "styleFontStyleName": "Regular",
                             "fontStyleName": null,
@@ -13475,30 +13459,6 @@
                             "colorVar": "Fl\u00e4che/inkSecondary",
                             "fontSizeVar": "font/size/s",
                             "sizing": "HUG"
-                          },
-                          {
-                            "kind": "frame",
-                            "name": "Platzhalter",
-                            "dir": "HORIZONTAL",
-                            "counterAlign": "CENTER",
-                            "paddingXVar": "spacing/4",
-                            "paddingYVar": "spacing/2",
-                            "radiusVar": "border/radius/card",
-                            "fillVar": "color/gray/200",
-                            "children": [
-                              {
-                                "kind": "text",
-                                "name": "Label",
-                                "content": "ProvenExpert-Widget (Platzhalter)",
-                                "textStyleName": "HERO Type Scale/Body/Body S",
-                                "styleFontStyleName": "Regular",
-                                "fontStyleName": null,
-                                "fontFamily": "Hero",
-                                "colorVar": "color/gray/900",
-                                "fontSizeVar": "font/size/s",
-                                "sizing": "HUG"
-                              }
-                            ]
                           }
                         ]
                       }
@@ -13511,7 +13471,7 @@
         }
       ],
       "knownGaps": [
-        "Desktop (xl): Marke links (Logo 192px, 4 Social-Icons, Companisto-Platzhalter), 5 Link-Spalten rechts. Section im Variablen-Mode Dark (im Code Default containerFill dark); Logo ist die wei\u00dfe Logo-Datei als Vektor, Social-Icons brauchen die installierte Font Awesome 7 Brands. Companisto-Badge und ProvenExpert-Widget sind Platzhalter-K\u00e4sten wie im Code."
+        "Desktop (xl): Logo mit Claim in einer Zeile, darunter 5 Link-Spalten \u00fcber die volle Breite, dann Social-Textlinks (inkl. Companisto) mit ProvenExpert-Rating-Platzhalter, Trennlinie, Copyright. Section im Variablen-Mode Dark (im Code Default containerFill dark); Logo ist die wei\u00dfe Logo-Datei als Vektor. Der Claim steht in Gro\u00dfbuchstaben, Gewicht extrabold und Laufweite snug sind im Figma-Text nicht abgebildet."
       ]
     }
   },
