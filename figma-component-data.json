@@ -12365,7 +12365,7 @@
         "Desktop: Bento-Grid mit 4 Spalten (Abstand 16px), Kachelanordnung aus bentoPattern(5) der Quelle (f\u00fcllt immer ein volles Rechteck), dicht gepackt wie grid-auto-flow: dense und mit festen Positionen gezeichnet (kein Auto-Layout). Kacheln sind graue Bild-Platzhalter. Header ohne Overline."
       ]
     },
-    "Related-Stories": {
+    "Card-Grid-Section": {
       "variantAxes": {
         "Header": [
           "true",
@@ -12376,7 +12376,7 @@
         "Header"
       ],
       "gridColProps": [],
-      "targetFrameName": "Generated from Code \u2014 Related-Stories",
+      "targetFrameName": "Generated from Code \u2014 Card-Grid-Section",
       "variants": [
         {
           "name": "Header=true",
@@ -12385,7 +12385,7 @@
           },
           "tree": {
             "kind": "frame",
-            "name": "Related-Stories",
+            "name": "Card-Grid-Section",
             "dir": "VERTICAL",
             "width": 1440,
             "fillVar": "Fl\u00e4che/ground",
@@ -12626,7 +12626,7 @@
           },
           "tree": {
             "kind": "frame",
-            "name": "Related-Stories",
+            "name": "Card-Grid-Section",
             "dir": "VERTICAL",
             "width": 1440,
             "fillVar": "Fl\u00e4che/ground",
@@ -12820,7 +12820,7 @@
         }
       ],
       "knownGaps": [
-        "Desktop, 3 Spalten, 3 Blog-Cards (Bild 16:9 als Platzhalter, Kategorie, Headline aus den Demo-Daten); der Hover-Panel-Effekt der Cards ist nicht abgebildet. Header ohne Overline."
+        "Desktop, 3 Spalten, 3 Blog-Cards Animated (Standard-Kartentyp; Bild 16:9 als Platzhalter, Kategorie, Headline aus den Demo-Daten); der Hover-Panel-Effekt der Cards ist nicht abgebildet. Die anderen Kartentypen (Blog, Media, Feature, Icon, KPI), die Kartenfl\u00e4che und die Overline des Headers sind nur im Code w\u00e4hlbar, nicht in der Figma-Komponente."
       ]
     },
     "Footer": {
