@@ -11050,7 +11050,7 @@
                                   {
                                     "kind": "text",
                                     "name": "Overline",
-                                    "content": "Kapitel 1 \u00b7 Ausgangslage",
+                                    "content": "Kapitel 1",
                                     "textStyleName": "HERO Type Scale/Overline/Overline M",
                                     "styleFontStyleName": "Regular",
                                     "fontStyleName": null,
@@ -11062,7 +11062,7 @@
                                   {
                                     "kind": "text",
                                     "name": "Headline",
-                                    "content": "Zwei Abende die Woche f\u00fcr Angebote",
+                                    "content": "\u00dcberschrift des Kapitels",
                                     "textStyleName": "HERO Type Scale/Display/Display S",
                                     "styleFontStyleName": "Extrabold",
                                     "fontStyleName": null,
@@ -11166,7 +11166,7 @@
                                   {
                                     "kind": "text",
                                     "name": "Overline",
-                                    "content": "Kapitel 1 \u00b7 Ausgangslage",
+                                    "content": "Kapitel 1",
                                     "textStyleName": "HERO Type Scale/Overline/Overline M",
                                     "styleFontStyleName": "Regular",
                                     "fontStyleName": null,
@@ -11178,7 +11178,7 @@
                                   {
                                     "kind": "text",
                                     "name": "Headline",
-                                    "content": "Zwei Abende die Woche f\u00fcr Angebote",
+                                    "content": "\u00dcberschrift des Kapitels",
                                     "textStyleName": "HERO Type Scale/Display/Display S",
                                     "styleFontStyleName": "Extrabold",
                                     "fontStyleName": null,
@@ -11269,7 +11269,7 @@
                                   {
                                     "kind": "text",
                                     "name": "Overline",
-                                    "content": "Kapitel 1 \u00b7 Ausgangslage",
+                                    "content": "Kapitel 1",
                                     "textStyleName": "HERO Type Scale/Overline/Overline M",
                                     "styleFontStyleName": "Regular",
                                     "fontStyleName": null,
@@ -11281,7 +11281,7 @@
                                   {
                                     "kind": "text",
                                     "name": "Headline",
-                                    "content": "Zwei Abende die Woche f\u00fcr Angebote",
+                                    "content": "\u00dcberschrift des Kapitels",
                                     "textStyleName": "HERO Type Scale/Display/Display S",
                                     "styleFontStyleName": "Extrabold",
                                     "fontStyleName": null,
@@ -11386,7 +11386,7 @@
                                   {
                                     "kind": "text",
                                     "name": "Overline",
-                                    "content": "Kapitel 1 \u00b7 Ausgangslage",
+                                    "content": "Kapitel 1",
                                     "textStyleName": "HERO Type Scale/Overline/Overline M",
                                     "styleFontStyleName": "Regular",
                                     "fontStyleName": null,
@@ -11398,7 +11398,7 @@
                                   {
                                     "kind": "text",
                                     "name": "Headline",
-                                    "content": "Zwei Abende die Woche f\u00fcr Angebote",
+                                    "content": "\u00dcberschrift des Kapitels",
                                     "textStyleName": "HERO Type Scale/Display/Display S",
                                     "styleFontStyleName": "Extrabold",
                                     "fontStyleName": null,
