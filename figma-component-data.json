@@ -876,7 +876,7 @@
         "Type": [
           "Media",
           "Quote",
-          "Icon",
+          "Feature",
           "KPI"
         ],
         "Variant": [
@@ -1100,9 +1100,9 @@
           }
         },
         {
-          "name": "Type=Icon, Variant=inverse",
+          "name": "Type=Feature, Variant=inverse",
           "props": {
-            "Type": "Icon",
+            "Type": "Feature",
             "Variant": "inverse"
           },
           "tree": {
@@ -1115,33 +1115,33 @@
             "strokeVar": null,
             "radiusVar": "border/radius/card",
             "paddingVar": "spacing/8",
-            "justify": "SPACE_BETWEEN",
+            "gapVar": "spacing/3",
             "children": [
               {
-                "kind": "iconBadge",
-                "name": "Icon-Container",
-                "size": 48,
-                "radiusVar": "border/radius/full",
-                "fillVar": "background/primary",
-                "glyph": "\uf015",
-                "font": {
-                  "family": "Font Awesome 7 Pro",
-                  "style": "Regular"
-                },
-                "glyphSize": 24,
-                "glyphVar": "foreground/primary"
-              },
-              {
                 "kind": "frame",
-                "name": "Text",
+                "name": "Kopf",
                 "dir": "VERTICAL",
-                "gapVar": "spacing/3",
+                "gapVar": "spacing/16",
                 "sizing": "FILL",
                 "children": [
                   {
+                    "kind": "iconBadge",
+                    "name": "Icon-Container",
+                    "size": 48,
+                    "radiusVar": "border/radius/full",
+                    "fillVar": "background/primary",
+                    "glyph": "\uf015",
+                    "font": {
+                      "family": "Font Awesome 7 Pro",
+                      "style": "Regular"
+                    },
+                    "glyphSize": 24,
+                    "glyphVar": "foreground/primary"
+                  },
+                  {
                     "kind": "text",
                     "name": "Headline",
-                    "content": "Komplette Auftragsabwicklung",
+                    "content": "Alles verbunden.",
                     "textStyleName": "HERO Type Scale/Headline/Headline S",
                     "styleFontStyleName": "Bold",
                     "fontStyleName": null,
@@ -1149,20 +1149,20 @@
                     "colorVar": "Fl\u00e4che/onInverse",
                     "fontSizeVar": "font/size/xl",
                     "sizing": "FILL"
-                  },
-                  {
-                    "kind": "text",
-                    "name": "Body",
-                    "content": "Mit HERO erledigst du deine komplette Auftragsabwicklung online. Alles in nur einer einzigen Handwerkersoftware.",
-                    "textStyleName": "HERO Type Scale/Body/Body M",
-                    "styleFontStyleName": "Regular",
-                    "fontStyleName": null,
-                    "fontFamily": "Hero",
-                    "colorVar": "Fl\u00e4che/onInverseSecondary",
-                    "fontSizeVar": "font/size/m",
-                    "sizing": "FILL"
                   }
                 ]
+              },
+              {
+                "kind": "text",
+                "name": "Body",
+                "content": "Von KI-gest\u00fctzter Kommunikation bis zum integrierten Finanzmanagement. Ein System, das mit deinem Betrieb w\u00e4chst.",
+                "textStyleName": "HERO Type Scale/Body/Body M",
+                "styleFontStyleName": "Regular",
+                "fontStyleName": null,
+                "fontFamily": "Hero",
+                "colorVar": "Fl\u00e4che/onInverseSecondary",
+                "fontSizeVar": "font/size/m",
+                "sizing": "FILL"
               }
             ]
           }
@@ -1431,9 +1431,9 @@
           }
         },
         {
-          "name": "Type=Icon, Variant=subtle",
+          "name": "Type=Feature, Variant=subtle",
           "props": {
-            "Type": "Icon",
+            "Type": "Feature",
             "Variant": "subtle"
           },
           "tree": {
@@ -1446,33 +1446,33 @@
             "strokeVar": null,
             "radiusVar": "border/radius/card",
             "paddingVar": "spacing/8",
-            "justify": "SPACE_BETWEEN",
+            "gapVar": "spacing/3",
             "children": [
               {
-                "kind": "iconBadge",
-                "name": "Icon-Container",
-                "size": 48,
-                "radiusVar": "border/radius/full",
-                "fillVar": "background/inverse",
-                "glyph": "\uf015",
-                "font": {
-                  "family": "Font Awesome 7 Pro",
-                  "style": "Regular"
-                },
-                "glyphSize": 24,
-                "glyphVar": "foreground/onInverse"
-              },
-              {
                 "kind": "frame",
-                "name": "Text",
+                "name": "Kopf",
                 "dir": "VERTICAL",
-                "gapVar": "spacing/3",
+                "gapVar": "spacing/16",
                 "sizing": "FILL",
                 "children": [
                   {
+                    "kind": "iconBadge",
+                    "name": "Icon-Container",
+                    "size": 48,
+                    "radiusVar": "border/radius/full",
+                    "fillVar": "background/inverse",
+                    "glyph": "\uf015",
+                    "font": {
+                      "family": "Font Awesome 7 Pro",
+                      "style": "Regular"
+                    },
+                    "glyphSize": 24,
+                    "glyphVar": "foreground/onInverse"
+                  },
+                  {
                     "kind": "text",
                     "name": "Headline",
-                    "content": "Komplette Auftragsabwicklung",
+                    "content": "Alles verbunden.",
                     "textStyleName": "HERO Type Scale/Headline/Headline S",
                     "styleFontStyleName": "Bold",
                     "fontStyleName": null,
@@ -1480,20 +1480,20 @@
                     "colorVar": "Fl\u00e4che/ink",
                     "fontSizeVar": "font/size/xl",
                     "sizing": "FILL"
-                  },
-                  {
-                    "kind": "text",
-                    "name": "Body",
-                    "content": "Mit HERO erledigst du deine komplette Auftragsabwicklung online. Alles in nur einer einzigen Handwerkersoftware.",
-                    "textStyleName": "HERO Type Scale/Body/Body M",
-                    "styleFontStyleName": "Regular",
-                    "fontStyleName": null,
-                    "fontFamily": "Hero",
-                    "colorVar": "Fl\u00e4che/inkSecondary",
-                    "fontSizeVar": "font/size/m",
-                    "sizing": "FILL"
                   }
                 ]
+              },
+              {
+                "kind": "text",
+                "name": "Body",
+                "content": "Von KI-gest\u00fctzter Kommunikation bis zum integrierten Finanzmanagement. Ein System, das mit deinem Betrieb w\u00e4chst.",
+                "textStyleName": "HERO Type Scale/Body/Body M",
+                "styleFontStyleName": "Regular",
+                "fontStyleName": null,
+                "fontFamily": "Hero",
+                "colorVar": "Fl\u00e4che/inkSecondary",
+                "fontSizeVar": "font/size/m",
+                "sizing": "FILL"
               }
             ]
           }
@@ -1762,9 +1762,9 @@
           }
         },
         {
-          "name": "Type=Icon, Variant=outlined",
+          "name": "Type=Feature, Variant=outlined",
           "props": {
-            "Type": "Icon",
+            "Type": "Feature",
             "Variant": "outlined"
           },
           "tree": {
@@ -1777,33 +1777,33 @@
             "strokeVar": "Fl\u00e4che/ink",
             "radiusVar": "border/radius/card",
             "paddingVar": "spacing/8",
-            "justify": "SPACE_BETWEEN",
+            "gapVar": "spacing/3",
             "children": [
               {
-                "kind": "iconBadge",
-                "name": "Icon-Container",
-                "size": 48,
-                "radiusVar": "border/radius/full",
-                "fillVar": "background/inverse",
-                "glyph": "\uf015",
-                "font": {
-                  "family": "Font Awesome 7 Pro",
-                  "style": "Regular"
-                },
-                "glyphSize": 24,
-                "glyphVar": "foreground/onInverse"
-              },
-              {
                 "kind": "frame",
-                "name": "Text",
+                "name": "Kopf",
                 "dir": "VERTICAL",
-                "gapVar": "spacing/3",
+                "gapVar": "spacing/16",
                 "sizing": "FILL",
                 "children": [
                   {
+                    "kind": "iconBadge",
+                    "name": "Icon-Container",
+                    "size": 48,
+                    "radiusVar": "border/radius/full",
+                    "fillVar": "background/inverse",
+                    "glyph": "\uf015",
+                    "font": {
+                      "family": "Font Awesome 7 Pro",
+                      "style": "Regular"
+                    },
+                    "glyphSize": 24,
+                    "glyphVar": "foreground/onInverse"
+                  },
+                  {
                     "kind": "text",
                     "name": "Headline",
-                    "content": "Komplette Auftragsabwicklung",
+                    "content": "Alles verbunden.",
                     "textStyleName": "HERO Type Scale/Headline/Headline S",
                     "styleFontStyleName": "Bold",
                     "fontStyleName": null,
@@ -1811,20 +1811,20 @@
                     "colorVar": "Fl\u00e4che/ink",
                     "fontSizeVar": "font/size/xl",
                     "sizing": "FILL"
-                  },
-                  {
-                    "kind": "text",
-                    "name": "Body",
-                    "content": "Mit HERO erledigst du deine komplette Auftragsabwicklung online. Alles in nur einer einzigen Handwerkersoftware.",
-                    "textStyleName": "HERO Type Scale/Body/Body M",
-                    "styleFontStyleName": "Regular",
-                    "fontStyleName": null,
-                    "fontFamily": "Hero",
-                    "colorVar": "Fl\u00e4che/inkSecondary",
-                    "fontSizeVar": "font/size/m",
-                    "sizing": "FILL"
                   }
                 ]
+              },
+              {
+                "kind": "text",
+                "name": "Body",
+                "content": "Von KI-gest\u00fctzter Kommunikation bis zum integrierten Finanzmanagement. Ein System, das mit deinem Betrieb w\u00e4chst.",
+                "textStyleName": "HERO Type Scale/Body/Body M",
+                "styleFontStyleName": "Regular",
+                "fontStyleName": null,
+                "fontFamily": "Hero",
+                "colorVar": "Fl\u00e4che/inkSecondary",
+                "fontSizeVar": "font/size/m",
+                "sizing": "FILL"
               }
             ]
           }
