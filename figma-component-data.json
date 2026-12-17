@@ -12183,7 +12183,7 @@
                       },
                       {
                         "kind": "frame",
-                        "name": "Bento-Grid",
+                        "name": "Galerie-Grid",
                         "dir": "NONE",
                         "sizing": "FILL",
                         "fixedHeight": 632,
@@ -12286,7 +12286,7 @@
                     "children": [
                       {
                         "kind": "frame",
-                        "name": "Bento-Grid",
+                        "name": "Galerie-Grid",
                         "dir": "NONE",
                         "sizing": "FILL",
                         "fixedHeight": 632,
@@ -12362,7 +12362,7 @@
         }
       ],
       "knownGaps": [
-        "Desktop: Bento-Grid mit 4 Spalten (Abstand 16px), Kachelanordnung aus bentoPattern(5) der Quelle (f\u00fcllt immer ein volles Rechteck), dicht gepackt wie grid-auto-flow: dense und mit festen Positionen gezeichnet (kein Auto-Layout). Kacheln sind graue Bild-Platzhalter. Header ohne Overline."
+        "Desktop: Galerie-Grid mit 4 Spalten (Abstand 16px), Kachelanordnung aus galeriePattern(5) der Quelle (f\u00fcllt immer ein volles Rechteck), dicht gepackt wie grid-auto-flow: dense und mit festen Positionen gezeichnet (kein Auto-Layout). Kacheln sind graue Bild-Platzhalter. Header ohne Overline."
       ]
     },
     "Card-Grid-Section": {
