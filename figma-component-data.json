@@ -2704,381 +2704,6 @@
         "Logos sind graue Platzhalter-Rechtecke (141\u00d794px, 3:2) auf Logo-Thumbnail-Karten; Test-Logos im Code sind selbst nur Platzhalterinhalt. Section nutzt die kompakte Rahmen-Dichte, ohne Header."
       ]
     },
-    "Kennzahlen": {
-      "variantAxes": {
-        "Header": [
-          "false",
-          "true"
-        ]
-      },
-      "gridRowProps": [
-        "Header"
-      ],
-      "gridColProps": [],
-      "targetFrameName": "Generated from Code \u2014 Kennzahlen",
-      "variants": [
-        {
-          "name": "Header=false",
-          "props": {
-            "Header": "false"
-          },
-          "tree": {
-            "kind": "frame",
-            "name": "Kennzahlen",
-            "dir": "VERTICAL",
-            "width": 1440,
-            "fillVar": "Fl\u00e4che/ground",
-            "paddingXVar": "spacing/20",
-            "paddingYVar": "spacing/32",
-            "children": [
-              {
-                "kind": "frame",
-                "name": "Container",
-                "dir": "VERTICAL",
-                "sizing": "FILL",
-                "children": [
-                  {
-                    "kind": "frame",
-                    "name": "Slot-Inhalt",
-                    "dir": "VERTICAL",
-                    "gapVar": "spacing/16",
-                    "sizing": "FILL",
-                    "children": [
-                      {
-                        "kind": "frame",
-                        "name": "Fakten-Liste",
-                        "dir": "HORIZONTAL",
-                        "gapVar": "layout/gutter",
-                        "sizing": "FILL",
-                        "children": [
-                          {
-                            "kind": "frame",
-                            "name": "Fakt",
-                            "dir": "VERTICAL",
-                            "gapVar": "spacing/2",
-                            "sizing": "FILL",
-                            "paddingYVar": "spacing/6",
-                            "strokeVar": "Fl\u00e4che/lineStrong",
-                            "strokeSides": "TOP",
-                            "children": [
-                              {
-                                "kind": "text",
-                                "name": "Wert",
-                                "content": "20 h",
-                                "textStyleName": "HERO Type Scale/Display/Display S",
-                                "styleFontStyleName": "Extrabold",
-                                "fontStyleName": null,
-                                "fontFamily": "Hero",
-                                "colorVar": "Fl\u00e4che/ink",
-                                "fontSizeVar": "font/size/5xl",
-                                "sizing": "FILL"
-                              },
-                              {
-                                "kind": "text",
-                                "name": "Typ",
-                                "content": "pro Woche eingespart",
-                                "textStyleName": "HERO Type Scale/Overline/Overline S",
-                                "styleFontStyleName": "Regular",
-                                "fontStyleName": null,
-                                "fontFamily": "Hero",
-                                "colorVar": "Fl\u00e4che/inkSecondary",
-                                "fontSizeVar": "font/size/s",
-                                "sizing": "FILL"
-                              }
-                            ]
-                          },
-                          {
-                            "kind": "frame",
-                            "name": "Fakt",
-                            "dir": "VERTICAL",
-                            "gapVar": "spacing/2",
-                            "sizing": "FILL",
-                            "paddingYVar": "spacing/6",
-                            "strokeVar": "Fl\u00e4che/lineStrong",
-                            "strokeSides": "TOP",
-                            "children": [
-                              {
-                                "kind": "text",
-                                "name": "Wert",
-                                "content": "6 Wo.",
-                                "textStyleName": "HERO Type Scale/Display/Display S",
-                                "styleFontStyleName": "Extrabold",
-                                "fontStyleName": null,
-                                "fontFamily": "Hero",
-                                "colorVar": "Fl\u00e4che/ink",
-                                "fontSizeVar": "font/size/5xl",
-                                "sizing": "FILL"
-                              },
-                              {
-                                "kind": "text",
-                                "name": "Typ",
-                                "content": "bis alle Monteure umgestellt waren",
-                                "textStyleName": "HERO Type Scale/Overline/Overline S",
-                                "styleFontStyleName": "Regular",
-                                "fontStyleName": null,
-                                "fontFamily": "Hero",
-                                "colorVar": "Fl\u00e4che/inkSecondary",
-                                "fontSizeVar": "font/size/s",
-                                "sizing": "FILL"
-                              }
-                            ]
-                          },
-                          {
-                            "kind": "frame",
-                            "name": "Fakt",
-                            "dir": "VERTICAL",
-                            "gapVar": "spacing/2",
-                            "sizing": "FILL",
-                            "paddingYVar": "spacing/6",
-                            "strokeVar": "Fl\u00e4che/lineStrong",
-                            "strokeSides": "TOP",
-                            "children": [
-                              {
-                                "kind": "text",
-                                "name": "Wert",
-                                "content": "40",
-                                "textStyleName": "HERO Type Scale/Display/Display S",
-                                "styleFontStyleName": "Extrabold",
-                                "fontStyleName": null,
-                                "fontFamily": "Hero",
-                                "colorVar": "Fl\u00e4che/ink",
-                                "fontSizeVar": "font/size/5xl",
-                                "sizing": "FILL"
-                              },
-                              {
-                                "kind": "text",
-                                "name": "Typ",
-                                "content": "parallele Auftr\u00e4ge im Blick",
-                                "textStyleName": "HERO Type Scale/Overline/Overline S",
-                                "styleFontStyleName": "Regular",
-                                "fontStyleName": null,
-                                "fontFamily": "Hero",
-                                "colorVar": "Fl\u00e4che/inkSecondary",
-                                "fontSizeVar": "font/size/s",
-                                "sizing": "FILL"
-                              }
-                            ]
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          }
-        },
-        {
-          "name": "Header=true",
-          "props": {
-            "Header": "true"
-          },
-          "tree": {
-            "kind": "frame",
-            "name": "Kennzahlen",
-            "dir": "VERTICAL",
-            "width": 1440,
-            "fillVar": "Fl\u00e4che/ground",
-            "paddingXVar": "spacing/20",
-            "paddingYVar": "spacing/32",
-            "children": [
-              {
-                "kind": "frame",
-                "name": "Container",
-                "dir": "VERTICAL",
-                "sizing": "FILL",
-                "children": [
-                  {
-                    "kind": "frame",
-                    "name": "Slot-Inhalt",
-                    "dir": "VERTICAL",
-                    "gapVar": "spacing/16",
-                    "sizing": "FILL",
-                    "children": [
-                      {
-                        "kind": "frame",
-                        "name": "Header-Slot (Text-Block)",
-                        "dir": "VERTICAL",
-                        "gapVar": "spacing/4",
-                        "sizing": "FILL",
-                        "children": [
-                          {
-                            "kind": "frame",
-                            "name": "Overline + Headline",
-                            "dir": "VERTICAL",
-                            "gapVar": "spacing/2",
-                            "sizing": "FILL",
-                            "children": [
-                              {
-                                "kind": "text",
-                                "name": "Overline",
-                                "content": "Deine Timesaver f\u00fcr maximale Effizienz",
-                                "textStyleName": "HERO Type Scale/Overline/Overline M",
-                                "styleFontStyleName": "Regular",
-                                "fontStyleName": null,
-                                "fontFamily": "Hero",
-                                "colorVar": "Fl\u00e4che/inkSecondary",
-                                "fontSizeVar": "font/size/m",
-                                "sizing": "FILL"
-                              },
-                              {
-                                "kind": "text",
-                                "name": "Headline",
-                                "content": "Deine Timesaver f\u00fcr maximale Effizienz",
-                                "textStyleName": "HERO Type Scale/Display/Display S",
-                                "styleFontStyleName": "Extrabold",
-                                "fontStyleName": null,
-                                "fontFamily": "Hero",
-                                "colorVar": "Fl\u00e4che/ink",
-                                "fontSizeVar": "font/size/5xl",
-                                "sizing": "FILL"
-                              }
-                            ]
-                          },
-                          {
-                            "kind": "text",
-                            "name": "Subheading",
-                            "content": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam. Lorem ipsum dolor sit amet.",
-                            "textStyleName": "HERO Type Scale/Subhead/Subhead S",
-                            "styleFontStyleName": "Regular",
-                            "fontStyleName": null,
-                            "fontFamily": "Hero",
-                            "colorVar": "Fl\u00e4che/inkSecondary",
-                            "fontSizeVar": "font/size/xl",
-                            "sizing": "FILL"
-                          }
-                        ]
-                      },
-                      {
-                        "kind": "frame",
-                        "name": "Fakten-Liste",
-                        "dir": "HORIZONTAL",
-                        "gapVar": "layout/gutter",
-                        "sizing": "FILL",
-                        "children": [
-                          {
-                            "kind": "frame",
-                            "name": "Fakt",
-                            "dir": "VERTICAL",
-                            "gapVar": "spacing/2",
-                            "sizing": "FILL",
-                            "paddingYVar": "spacing/6",
-                            "strokeVar": "Fl\u00e4che/lineStrong",
-                            "strokeSides": "TOP",
-                            "children": [
-                              {
-                                "kind": "text",
-                                "name": "Wert",
-                                "content": "20 h",
-                                "textStyleName": "HERO Type Scale/Display/Display S",
-                                "styleFontStyleName": "Extrabold",
-                                "fontStyleName": null,
-                                "fontFamily": "Hero",
-                                "colorVar": "Fl\u00e4che/ink",
-                                "fontSizeVar": "font/size/5xl",
-                                "sizing": "FILL"
-                              },
-                              {
-                                "kind": "text",
-                                "name": "Typ",
-                                "content": "pro Woche eingespart",
-                                "textStyleName": "HERO Type Scale/Overline/Overline S",
-                                "styleFontStyleName": "Regular",
-                                "fontStyleName": null,
-                                "fontFamily": "Hero",
-                                "colorVar": "Fl\u00e4che/inkSecondary",
-                                "fontSizeVar": "font/size/s",
-                                "sizing": "FILL"
-                              }
-                            ]
-                          },
-                          {
-                            "kind": "frame",
-                            "name": "Fakt",
-                            "dir": "VERTICAL",
-                            "gapVar": "spacing/2",
-                            "sizing": "FILL",
-                            "paddingYVar": "spacing/6",
-                            "strokeVar": "Fl\u00e4che/lineStrong",
-                            "strokeSides": "TOP",
-                            "children": [
-                              {
-                                "kind": "text",
-                                "name": "Wert",
-                                "content": "6 Wo.",
-                                "textStyleName": "HERO Type Scale/Display/Display S",
-                                "styleFontStyleName": "Extrabold",
-                                "fontStyleName": null,
-                                "fontFamily": "Hero",
-                                "colorVar": "Fl\u00e4che/ink",
-                                "fontSizeVar": "font/size/5xl",
-                                "sizing": "FILL"
-                              },
-                              {
-                                "kind": "text",
-                                "name": "Typ",
-                                "content": "bis alle Monteure umgestellt waren",
-                                "textStyleName": "HERO Type Scale/Overline/Overline S",
-                                "styleFontStyleName": "Regular",
-                                "fontStyleName": null,
-                                "fontFamily": "Hero",
-                                "colorVar": "Fl\u00e4che/inkSecondary",
-                                "fontSizeVar": "font/size/s",
-                                "sizing": "FILL"
-                              }
-                            ]
-                          },
-                          {
-                            "kind": "frame",
-                            "name": "Fakt",
-                            "dir": "VERTICAL",
-                            "gapVar": "spacing/2",
-                            "sizing": "FILL",
-                            "paddingYVar": "spacing/6",
-                            "strokeVar": "Fl\u00e4che/lineStrong",
-                            "strokeSides": "TOP",
-                            "children": [
-                              {
-                                "kind": "text",
-                                "name": "Wert",
-                                "content": "40",
-                                "textStyleName": "HERO Type Scale/Display/Display S",
-                                "styleFontStyleName": "Extrabold",
-                                "fontStyleName": null,
-                                "fontFamily": "Hero",
-                                "colorVar": "Fl\u00e4che/ink",
-                                "fontSizeVar": "font/size/5xl",
-                                "sizing": "FILL"
-                              },
-                              {
-                                "kind": "text",
-                                "name": "Typ",
-                                "content": "parallele Auftr\u00e4ge im Blick",
-                                "textStyleName": "HERO Type Scale/Overline/Overline S",
-                                "styleFontStyleName": "Regular",
-                                "fontStyleName": null,
-                                "fontFamily": "Hero",
-                                "colorVar": "Fl\u00e4che/inkSecondary",
-                                "fontSizeVar": "font/size/s",
-                                "sizing": "FILL"
-                              }
-                            ]
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          }
-        }
-      ],
-      "knownGaps": [
-        "Fakten-Liste vereinfacht: Spalten gleich breit statt auto-fit-Grid, Linie oben pro Fakt als Rahmen oben (border/subtle); die gestrichelt auslaufende Linie des CSS entf\u00e4llt.",
-        "Header-Text ist der Beispieltext des Text-Blocks (Overline/Headline/Subheading), Werte kommen aus kpi-facts.stories.js (Platzhalter)."
-      ]
-    },
     "CTA-Widgets": {
       "variantAxes": {
         "Widget": [
@@ -5582,25 +5207,13 @@
                                   {
                                     "kind": "text",
                                     "name": "Wert",
-                                    "content": "Tischlerei Steffen Lichtenstein",
+                                    "content": "Tischlerei Maik Othmer",
                                     "textStyleName": "HERO Type Scale/Headline/Headline S",
                                     "styleFontStyleName": "Bold",
                                     "fontStyleName": null,
                                     "fontFamily": "Hero",
                                     "colorVar": "Fl\u00e4che/ink",
                                     "fontSizeVar": "font/size/xl",
-                                    "sizing": "FILL"
-                                  },
-                                  {
-                                    "kind": "text",
-                                    "name": "Typ",
-                                    "content": "Betrieb",
-                                    "textStyleName": "HERO Type Scale/Overline/Overline S",
-                                    "styleFontStyleName": "Regular",
-                                    "fontStyleName": null,
-                                    "fontFamily": "Hero",
-                                    "colorVar": "Fl\u00e4che/inkSecondary",
-                                    "fontSizeVar": "font/size/s",
                                     "sizing": "FILL"
                                   }
                                 ]
@@ -5618,25 +5231,13 @@
                                   {
                                     "kind": "text",
                                     "name": "Wert",
-                                    "content": "Sch\u00e4dlingsbek\u00e4mpfung",
+                                    "content": "Gr\u00fcndung: 1991",
                                     "textStyleName": "HERO Type Scale/Headline/Headline S",
                                     "styleFontStyleName": "Bold",
                                     "fontStyleName": null,
                                     "fontFamily": "Hero",
                                     "colorVar": "Fl\u00e4che/ink",
                                     "fontSizeVar": "font/size/xl",
-                                    "sizing": "FILL"
-                                  },
-                                  {
-                                    "kind": "text",
-                                    "name": "Typ",
-                                    "content": "Gewerk",
-                                    "textStyleName": "HERO Type Scale/Overline/Overline S",
-                                    "styleFontStyleName": "Regular",
-                                    "fontStyleName": null,
-                                    "fontFamily": "Hero",
-                                    "colorVar": "Fl\u00e4che/inkSecondary",
-                                    "fontSizeVar": "font/size/s",
                                     "sizing": "FILL"
                                   }
                                 ]
@@ -5654,25 +5255,13 @@
                                   {
                                     "kind": "text",
                                     "name": "Wert",
-                                    "content": "Herzebrock-Clarholz",
+                                    "content": "Sitz: Sarstedt bei Hannover",
                                     "textStyleName": "HERO Type Scale/Headline/Headline S",
                                     "styleFontStyleName": "Bold",
                                     "fontStyleName": null,
                                     "fontFamily": "Hero",
                                     "colorVar": "Fl\u00e4che/ink",
                                     "fontSizeVar": "font/size/xl",
-                                    "sizing": "FILL"
-                                  },
-                                  {
-                                    "kind": "text",
-                                    "name": "Typ",
-                                    "content": "Standort",
-                                    "textStyleName": "HERO Type Scale/Overline/Overline S",
-                                    "styleFontStyleName": "Regular",
-                                    "fontStyleName": null,
-                                    "fontFamily": "Hero",
-                                    "colorVar": "Fl\u00e4che/inkSecondary",
-                                    "fontSizeVar": "font/size/s",
                                     "sizing": "FILL"
                                   }
                                 ]
@@ -5690,25 +5279,13 @@
                                   {
                                     "kind": "text",
                                     "name": "Wert",
-                                    "content": "18",
+                                    "content": "Gewerk: Tischlerei",
                                     "textStyleName": "HERO Type Scale/Headline/Headline S",
                                     "styleFontStyleName": "Bold",
                                     "fontStyleName": null,
                                     "fontFamily": "Hero",
                                     "colorVar": "Fl\u00e4che/ink",
                                     "fontSizeVar": "font/size/xl",
-                                    "sizing": "FILL"
-                                  },
-                                  {
-                                    "kind": "text",
-                                    "name": "Typ",
-                                    "content": "Mitarbeiter",
-                                    "textStyleName": "HERO Type Scale/Overline/Overline S",
-                                    "styleFontStyleName": "Regular",
-                                    "fontStyleName": null,
-                                    "fontFamily": "Hero",
-                                    "colorVar": "Fl\u00e4che/inkSecondary",
-                                    "fontSizeVar": "font/size/s",
                                     "sizing": "FILL"
                                   }
                                 ]
@@ -5735,25 +5312,13 @@
                                   {
                                     "kind": "text",
                                     "name": "Wert",
-                                    "content": "HERO OS Plus",
+                                    "content": "Gr\u00f6\u00dfe: > 80 Mitarbeitende",
                                     "textStyleName": "HERO Type Scale/Headline/Headline S",
                                     "styleFontStyleName": "Bold",
                                     "fontStyleName": null,
                                     "fontFamily": "Hero",
                                     "colorVar": "Fl\u00e4che/ink",
                                     "fontSizeVar": "font/size/xl",
-                                    "sizing": "FILL"
-                                  },
-                                  {
-                                    "kind": "text",
-                                    "name": "Typ",
-                                    "content": "Plan",
-                                    "textStyleName": "HERO Type Scale/Overline/Overline S",
-                                    "styleFontStyleName": "Regular",
-                                    "fontStyleName": null,
-                                    "fontFamily": "Hero",
-                                    "colorVar": "Fl\u00e4che/inkSecondary",
-                                    "fontSizeVar": "font/size/s",
                                     "sizing": "FILL"
                                   }
                                 ]
@@ -5771,25 +5336,13 @@
                                   {
                                     "kind": "text",
                                     "name": "Wert",
-                                    "content": "tischlerei-lichtenstein.de",
+                                    "content": "www.tischlerei-othmer.de",
                                     "textStyleName": "HERO Type Scale/Headline/Headline S",
                                     "styleFontStyleName": "Bold",
                                     "fontStyleName": null,
                                     "fontFamily": "Hero",
                                     "colorVar": "Fl\u00e4che/ink",
                                     "fontSizeVar": "font/size/xl",
-                                    "sizing": "FILL"
-                                  },
-                                  {
-                                    "kind": "text",
-                                    "name": "Typ",
-                                    "content": "Website",
-                                    "textStyleName": "HERO Type Scale/Overline/Overline S",
-                                    "styleFontStyleName": "Regular",
-                                    "fontStyleName": null,
-                                    "fontFamily": "Hero",
-                                    "colorVar": "Fl\u00e4che/inkSecondary",
-                                    "fontSizeVar": "font/size/s",
                                     "sizing": "FILL"
                                   }
                                 ]
@@ -5807,7 +5360,7 @@
         }
       ],
       "knownGaps": [
-        "Desktop: 4 Fakten-Spalten (6 Fakten = 2 Reihen), Linie oben pro Fakt als Rahmen oben; die auslaufende Linien-Optik und die senkrechten Trennlinien ab 1024px sind vereinfacht. Headline im Display-L-Style wie der Hero-Text-Block."
+        "Vereinfacht: der Code zeigt die Fakten als Icon-Liste in einer grauen Card (ui/list), Figma nur als Text-Reihen mit Linie oben (4 Spalten, 6 Fakten = 2 Reihen), ohne Icons und Card. Headline im Display-L-Style wie der Hero-Text-Block."
       ]
     },
     "Pricing": {
@@ -13484,7 +13037,6 @@
     "Divider",
     "Dropdown",
     "Dropdown Group",
-    "Fact List",
     "Icon",
     "Input",
     "List",
